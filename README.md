@@ -58,26 +58,76 @@ I then built an interactive Microsoft Power BI dashboard to analyse the collecte
 This project helped me develop practical experience integrating APIs, Python, relational databases and business intelligence tools into a complete data pipeline.
 
 **[View Melbourne Weather Analytics Project](projects/melbourne-weather-analytics/)**
-### 3. Machine Learning — Planned
 
-I intend to explore machine learning using currency price data, including data preparation, modelling and evaluating predictions.
 
-### 4. Smart Data Centre Monitoring
+### 3. Smart Data Centre Monitoring — CPS, IoT & AWS
 
-During my studies, I worked on a cyber-physical systems project involving simulated data-centre sensors, MQTT messaging, Node-RED dashboards and automated alerts.
+This project originated from a Cyber-Physical Systems (CPS)
+group assignment undertaken during my Diploma of Applied
+Technologies at Swinburne. The system was subsequently adapted,
+refined and extended for my professional portfolio.
 
-I plan to document this project separately in my portfolio.
+The system monitors six sensor types across five simulated
+data centre server racks, using Python, MQTT and Node-RED.
+
+**Technologies used:**
+- Python and JavaScript
+- MQTT and HiveMQ
+- Node-RED and Node-RED Dashboard
+- Amazon API Gateway
+- AWS Lambda
+- Amazon SNS
+- Amazon CloudWatch
+- AWS IAM and Resource Groups
+
+**Key features:**
+- Centralised monitoring and five individual rack dashboards
+- Sensor validation and anomaly detection
+- Rule-based predictive risk analytics
+- Simulated emergency shutdown and cooling
+- Manual emergency controls and system recovery
+- Authenticated AWS API integration
+- Automated email notifications
+- Custom Lambda authoriser
+- CloudWatch logging and resource management
+
+This project helped me develop further practical experience
+in system integration, cloud security, network troubleshooting
+and automated incident response.
+
+The project includes an architecture diagram, 21 evidence
+screenshots and a detailed technical case study. All four
+planned API authentication tests passed.
+
+**[View Smart Data Centre Project](projects/smart-data-centre/)**
+
+**[View Smart Data Centre Case Study (PDF)](projects/smart-data-centre/reports/Smart-Data-Centre-Case-Study.pdf)**
+
+### 4. Machine Learning — Planned
+
+I intend to explore machine learning using currency price data,
+including data preparation, modelling and evaluating predictions.
 
 ## Technical Skills
 
 Some of the technologies I've worked with include:
 
-- **Cloud:** AWS S3, CloudFront, Lambda, API Gateway, Cognito, DynamoDB and CloudWatch
+- **Cloud:** AWS S3, CloudFront, Lambda, API Gateway, Cognito, DynamoDB, SNS, CloudWatch and Resource Groups
 - **Programming:** JavaScript, Python, HTML and CSS
+- **Databases:** Microsoft SQL Server, SQL and Amazon DynamoDB
+- **Data analytics:** Pandas, Microsoft Power BI and DAX
 - **Development tools:** Git, GitHub and Visual Studio Code
-- **Data and integration:** MQTT, Node-RED, APIs and data visualisation
-- **Security:** IAM, authentication, authorization and cloud security fundamentals
+- **Data and integration:** MQTT, Node-RED, REST APIs and data pipelines
+- **IoT and cyber-physical systems:** Sensor simulation, anomaly detection, monitoring dashboards and automated control logic
+- **Security:** IAM, authentication, authorisation, credential management and cloud security fundamentals
+- **Monitoring and troubleshooting:** CloudWatch, API testing, network connectivity and application debugging
+- **Technical documentation:** Architecture diagrams, technical reports and testing evidence
 
 ## What I'm Working Towards
 
 My aim is to continue building practical projects, improving
+my technical skills and developing experience across cloud
+computing, data analytics and IT.
+
+I am looking forward to applying these skills in a professional
+environment while continuing to learn and develop.

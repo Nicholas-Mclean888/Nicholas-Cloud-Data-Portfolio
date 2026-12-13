@@ -1,0 +1,39 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Private keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# AWS credentials and configuration
+.aws/
+
+# Obsolete project files
+SmartDataCentreOld.py
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+*.zip
+# Incomplete browser downloads
+*.crdownload
+*.part
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
